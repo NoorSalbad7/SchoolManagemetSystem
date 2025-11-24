@@ -352,29 +352,7 @@
 
 			<hr class="section-hr" />
 
-			<!-- row -->
-			<div class="row">
 
-				<div class="col-md-6">
-					<h3>Learn at Your Own Pace</h3>
-					<p class="lead">Flexible schedules and accessible resources empower everyone to learn anytime, anywhere.</p>
-					<p>
-						Whether you are a student starting out, a teacher sharing knowledge, or an admin supporting the system, EduSite adapts to your needs.
-					</p>
-				</div>
-
-				<div class="col-md-5 col-md-offset-1">
-					<a class="about-video" href="#">
-						<img src="./img/about-video.jpg" alt="Learning Video" />
-						<i class="play-icon fa fa-play"></i>
-					</a>
-				</div>
-
-			</div>
-			<!-- /row -->
-
-		</div>
-		<!-- /container -->
 
 	</div>
 	<!-- /Why us -->
